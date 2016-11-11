@@ -2,8 +2,10 @@
 
 ## Supervised Learning & Unsupervised Learning
 
-| Tables        | Are           | Cool  |
+|               | Supervised Learning   | Unsupervised Learning  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Input data    | (Feature, Label) | (Feature) |
+| Output data   | f(x) -> y     |  Tuỳ thuộc vào bài toán |
+| Cách đánh giá | Độ chính xác      | Tuỳ thuộc vào bài toán |
+| Các loại      | Prediction (Regression)      | Clustering |
+|               | Classification      | Topic Modeling |
