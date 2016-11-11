@@ -1,6 +1,6 @@
-## Định nghĩa Machine Learning
+### Định nghĩa Machine Learning
 
-## Supervised Learning & Unsupervised Learning
+### Supervised Learning & Unsupervised Learning
 
 |               | Supervised Learning   | Unsupervised Learning  |
 | ------------- |:-------------:|:-----:|
@@ -11,3 +11,6 @@
 | Các loại      | Classification      | Topic Modeling |
 |               |                     | Features Learning (PCA, SVD, NMF) |
 | Discussion    | Cần dán nhãn cho dữ liệu -> tốn thời gian, công sức | Có triển vọng phát triển trong tương lai? |
+
+### Linear Regression (hồi quy tuyến tính)
+Với một tập dữ liệu đầu vào bao gồm (feature x, label y), cần học được 1 hàm y=h(x). Trong trường hợp linear regression, hàm h(x) là tuyến tính. h(x) = $a_0$x + $a_1$
