@@ -18,5 +18,11 @@ Trong trường hợp linear regression, hàm h(x) là tuyến tính. ![](http:/
 
 Đánh giá hàm h(x) là tốt hay không dựa vào cost function ![](http://mathurl.com/hn28ok9.png?raw=true) => tìm ![](http://mathurl.com/glcmjrz.png?raw=true) để cost function có giá trị trung bình nhỏ nhất.
 
--> Cách tìm (http://mathurl.com/glcmjrz.png?raw=true) chính là contribution của bài báo.
+-> Cách tìm ![](http://mathurl.com/glcmjrz.png?raw=true) chính là contribution của bài báo.
 
+Các bước khi nghiên cứu 1 bài toán linear regression:
+Chọn dữ liệu -> chọn hàm h(x) (cách làm mang tính heuristic nhưng ko bị cứng nhắc) -> tìm ![](http://mathurl.com/glcmjrz.png?raw=true) (main contribution)
+
+### Giới thiệu 1 số tool hữu ích
+scikit_learn: thư viện python có sẵn 1 số function machine learning
+jupyter: tool lập trình tương tác
