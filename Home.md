@@ -13,5 +13,10 @@
 | Discussion    | Cần dán nhãn cho dữ liệu -> tốn thời gian, công sức | Có triển vọng phát triển trong tương lai? |
 
 ### Linear Regression (hồi quy tuyến tính)
-Với một tập dữ liệu đầu vào bao gồm (feature x, label y), cần học được 1 hàm y=h(x). Trong trường hợp linear regression, hàm h(x) là tuyến tính. ![](http://mathurl.com/hzs2x7v.png?raw=true).
-Để đánh giá hàm h(x) là tốt hay không 
+Với một tập dữ liệu đầu vào bao gồm (feature x, label y), cần học được 1 hàm y=h(x) để biểu diễn dữ liệu đầu vào.
+Trong trường hợp linear regression, hàm h(x) là tuyến tính. ![](http://mathurl.com/hzs2x7v.png?raw=true) => việc cần làm là tìm ra ![](http://mathurl.com/glcmjrz.png?raw=true)
+
+Đánh giá hàm h(x) là tốt hay không dựa vào cost function ![](http://mathurl.com/hn28ok9.png?raw=true) => tìm ![](http://mathurl.com/glcmjrz.png?raw=true) để cost function có giá trị trung bình nhỏ nhất.
+
+-> Cách tìm (http://mathurl.com/glcmjrz.png?raw=true) chính là contribution của bài báo.
+
