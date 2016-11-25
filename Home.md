@@ -21,8 +21,11 @@ Trong trường hợp linear regression, hàm h(x) là tuyến tính. ![](http:/
 -> Cách tìm ![](http://mathurl.com/glcmjrz.png?raw=true) chính là contribution của bài báo.
 
 Các bước khi nghiên cứu 1 bài toán linear regression:
+
 Chọn dữ liệu -> chọn hàm h(x) (cách làm mang tính heuristic nhưng ko bị cứng nhắc) -> tìm ![](http://mathurl.com/glcmjrz.png?raw=true) (main contribution)
 
 ### Giới thiệu 1 số tool hữu ích
+
 scikit_learn: thư viện python có sẵn 1 số function machine learning
+
 jupyter: tool lập trình tương tác
